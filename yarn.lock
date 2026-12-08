@@ -4471,10 +4471,10 @@ napi-postinstall@^0.3.4:
   resolved "https://registry.yarnpkg.com/napi-postinstall/-/napi-postinstall-0.3.7.tgz#fbd0708368aef8a4548f8d4d5c7b76f45671cb0c"
   integrity sha512-jyU4cU4kVAmy/3qjP+DcoQTNXfINHc+dFw54gGqWC8nu0mpV0kOnk7kff+J+Q18SbX0k3Np8Rm7yFjd3phatNQ==
 
-nativewind@5.0.0-rc.1:
-  version "5.0.0-rc.1"
-  resolved "https://registry.yarnpkg.com/nativewind/-/nativewind-5.0.0-rc.1.tgz#a23aeeb30f25eb66a68160b75f6987a08c6a0ca4"
-  integrity sha512-mqFulM0aJajUwWPO1CXdTMHpOnxQGgCABFSbQ1GuxaOs0nk8GqmiQ2N1N5Lm7GbDvgBwVl7uzjCM6EyPzlNWKw==
+nativewind@5.0.0-rc.2:
+  version "5.0.0-rc.2"
+  resolved "https://registry.yarnpkg.com/nativewind/-/nativewind-5.0.0-rc.2.tgz#474f2afd89401e1d28eaf00f90fbe1352c6b2d79"
+  integrity sha512-hVCTFSkwa5L0FQBgQRFa9CXgxIUxTQ5c2/W9UjZOJeTmHyDCv/BDts8BNEZxsKgJo8DaWiahSZ7606xCkw/qOA==
   dependencies:
     tailwindcss-safe-area "^1.1.0"
 
@@ -4873,10 +4873,10 @@ react-is@^18.0.0:
   resolved "https://registry.yarnpkg.com/react-is/-/react-is-18.3.1.tgz#e83557dc12eae63a99e003a46388b1dcbb44db7e"
   integrity sha512-/LLMVyas0ljjAtoYiPqYiL8VWXzUUdThrmU5+n20DZv+a+ClRoevUzw5JxU+Ieh5/c87ytoTBV9G1FiKfNJdmg==
 
-react-native-css@3.1.0-rc.1:
-  version "3.1.0-rc.1"
-  resolved "https://registry.yarnpkg.com/react-native-css/-/react-native-css-3.1.0-rc.1.tgz#1f981a70e79fad27fc8415bf3110e2dbd20ef63e"
-  integrity sha512-TT5NnkSK1TRlzbZWeJCyjYwEj7IWOZkGR+e42+PU5X6TQM/wW3CPplI44EbWyNz8QN0WeFzrkQTh3EvhO4cEWA==
+react-native-css@4.0.0-rc.1:
+  version "4.0.0-rc.1"
+  resolved "https://registry.yarnpkg.com/react-native-css/-/react-native-css-4.0.0-rc.1.tgz#ab7326508038a43a3b0d6966b6d05b634e168087"
+  integrity sha512-oEgt+0yJWHg5iwnfbKSTECMRmyNIJ7+EBBo5Dkg43inxduKeINtZ8Zg3lwEm2luaDgSc11vYrHLWAeTzGEQkIw==
   dependencies:
     "@types/debug" "^4.1.12"
     babel-plugin-react-compiler "^19.1.0-rc.2"
